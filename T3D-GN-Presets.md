@@ -3,7 +3,9 @@
 
 # 💡 Introduction:
 # Installation:
-
+- [T3D GN Presets](https://github.com/Tams3d/T3D-GN-Presets/) are Custom made Node Groups for Geometry Nodes which include Deformers, Fields, SDF, UV , Utilities and much more for free!
+This is an essential component of an artist’s toolkit which enables users to combine multiple nodes with endless possibilities in non-destructive workflows with existing Blender tools.
+🪄 Release Notes:
 # User Documentation
 - Getting started with T3D GN Presets
 - Frequently Asked Questions
